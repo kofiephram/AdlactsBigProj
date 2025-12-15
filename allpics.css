@@ -1,0 +1,23 @@
+.back{
+    font-size: 18px; 
+    border-radius:8px;
+    border-color:lime;
+    background-color:transparent;
+    color:lime;
+    padding-inline: 15px;
+    align-self: flex-end;
+
+    
+
+}
+body{
+    background-color: black;
+    padding-left: 30px;
+    padding-right: 30px;
+
+}
+
+button:hover{
+  border-color: lightgreen;
+  color:lightgreen;
+}

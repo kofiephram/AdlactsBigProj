@@ -1,0 +1,14 @@
+{
+    "folders": [
+		{
+			"path": "."
+		}
+	],
+	"extensions": {
+		"recommendations": [
+			"xdebug.php-pack",
+			"zobo.php-intellisense",
+			"xdebug.php-debug"
+		]
+	}
+}
