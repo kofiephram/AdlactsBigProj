@@ -1,0 +1,239 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #000;
+  background-image: url('pictures/taylor-smith-aDZ5YIuedQg-unsplash.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  opacity: 0.9;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+img:hover {
+  opacity: 1;
+  transform: scale(1.02);
+}
+
+/* ===== LANDING PAGE - index.html ===== */
+.landing {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.landing h1 {
+  font-weight: 800;
+  color: azure;
+  font-size: clamp(2.5rem, 8vw, 50px);
+  margin-bottom: 10px;
+}
+
+.landing h2 {
+  color: pink;
+  font-size: clamp(1.2rem, 4vw, 28px);
+  margin-bottom: 20px;
+}
+
+.landing .aim {
+  color: lightgreen;
+  font-size: clamp(1.1rem, 3vw, 30px);
+  font-weight: bold;
+  max-width: 700px;
+  margin-bottom: 40px;
+}
+
+.btn {
+  font-size: 14px;
+  border-radius: 8px;
+  border: 2px solid lime;
+  background-color: transparent;
+  color: lime;
+  padding: 8px 23px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin: 10px;
+  text-align: center;
+}
+
+.btn:hover {
+  color: lightgreen;
+  border-color: lightgreen;
+  background: rgba(50, 205, 50, 0.1);
+}
+
+/* ===== NAVBAR - for all pages ===== */
+.navbar {
+  list-style-type: none;
+  margin: 0 0 30px 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgba(0,0,0,0.8);
+  border: 1px solid aqua;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.navbar li {
+  float: none;
+}
+
+.navbar li a {
+  display: block;
+  color: aqua;
+  background-color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.navbar li a:hover {
+  background-color: grey;
+}
+
+/* ===== SECTION CONTAINER ===== */
+.shop-section, .product-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.shop-section h1, .product-page h1 {
+  font-weight: 800;
+  color: aqua;
+  font-family: serif;
+  font-size: clamp(2rem, 6vw, 50px);
+  text-align: center;
+  text-decoration: underline;
+  margin-bottom: 30px;
+}
+
+/* ===== TABLE FIX - NOW STRETCHES 100% ===== */
+table {
+  border-collapse: collapse;
+  border: 2px solid aqua;
+  width: 100%; /* This makes it fill the container */
+  table-layout: fixed; /* This forces columns to share space equally */
+  margin: 20px 0;
+}
+
+th, td {
+  border: 1px solid #dddddd;
+  text-align: center; /* center looks better for product specs */
+  padding: 12px 8px;
+  width: 25%; /* 4 columns = 25% each. They will now stretch */
+  word-wrap: break-word; /* stops text from overflowing */
+}
+
+th {
+  color: lightgreen;
+  background-color: black;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+td {
+  color: lightgreen;
+  font-size: 0.95rem;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(0,0,0,0.5);
+}
+
+#dis tr:hover {
+  background-color: gray;
+}
+
+/* ===== GALLERY GRID ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 30px 0;
+  text-align: center;
+}
+
+.gallery img {
+  width: 100%;
+}
+
+/* ===== PRODUCT PAGE ===== */
+.product-page img {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+.product-table {
+  border: 2px solid aqua;
+  width: 100%;
+  color: aqua;
+  margin-bottom: 30px;
+}
+
+/* ===== FOOTER / DISCLAIMER ===== */
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.footer h2 {
+  text-decoration: underline;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.brand {
+  text-align: center;
+  color: lime;
+  font-weight: bold;
+  padding: 20px 0;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  body {
+    padding: 0 10px;
+  }
+  .navbar {
+    flex-direction: column;
+  }
+  table {
+    font-size: 12px;
+  }
+  th, td {
+    padding: 8px 4px;
+  }
+}
